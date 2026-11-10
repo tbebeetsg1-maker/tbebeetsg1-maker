@@ -1,83 +1,65 @@
 # 👋 Hi, I'm Tabitha!
+### 🤖 AI Automation Engineer | Agentic AI • Workflow Automation • Data
 
-### 💻 Building Skills in Data & Database Technology
+I turn manual, messy business processes into automated, AI-powered workflows — and I build the data underneath that makes them work.
 
-I'm building my technical skills through hands-on projects in **SQL, databases, data analytics, Python, Power BI, AWS, and Agentic AI**.
+My background is business, accounting, procurement technology, and systems integration. Years of working with Coupa, cXML integrations, and financial processes taught me how business data moves between systems… and what happens when it breaks. 😅
 
-My background combines **business, accounting, procurement technology, systems integration, and IT**. My professional experience with Coupa and financial business processes has given me a practical understanding of how technology, data, and systems work together to support real-world operations.
-
-🔗 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/tabitha-bebee/)
+🔗 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/tabitha-bebee)
 
 ---
 
-## 🎯 Where I'm Headed
+## 🔄 Changing Gears
 
-I'm building on that foundation with **databases, SQL, data analytics, Python, Power BI, AWS, and AI**.
+I started this journey focused on databases — and I still love them. Along the way, I discovered what happens when you put **AI on top of solid data**: workflows that run themselves, reports that build themselves, and fewer hours lost to copy-paste work.
 
-My long-term goal is to become a **database expert** — someone who understands not just how to write SQL, but how databases are designed, optimized, secured, integrated, and used to support analytics and solve real business problems.
-
-I'm building toward that goal **one project at a time.** 🚀
+So I'm shifting gears toward **AI automation**, with databases as my foundation. AI is only as good as the data underneath it, and I understand both sides. 🧠🗄️
 
 ---
 
 ## 🛠️ What I'm Working With
 
-- 🗄️ **Oracle SQL & Database Technology**
-- 📊 **Data Analytics & Power BI**
-- 🐍 **Python**
-- ☁️ **AWS & Cloud Technology**
-- 🤖 **Agentic AI & Prompt Engineering**
-- 🔗 **Systems Integration**
-- 🐧 **Linux**
-- 🔄 **Agile / Scrum**
+🤖 Agentic AI, OpenAI API & Prompt Engineering<br>
+⚙️ Make.com & Workflow Automation<br>
+🐍 Python<br>
+🗄️ Oracle SQL & PL/SQL<br>
+☁️ AWS (Lambda, EventBridge, SNS, RDS, EC2)<br>
+📊 Power BI & DAX<br>
+🔗 Systems Integration (REST APIs, Postman, cXML)<br>
+🐧 Linux<br>
+🔄 Agile / Scrum
 
 ---
 
-## 🚀 What You'll Find Here
+## 🚀 Featured Projects
 
-I like learning by building.
-
-This GitHub is where I document projects, experiment with technology, and keep developing my technical skills through hands-on work.
-
-### Featured Projects
-
-- 🗄️ [Oracle SQL Portfolio](https://github.com/tbebeetsg1-maker/oracle-sql-portfolio-vtb)
-- 🧾 [AR Invoice Database](https://github.com/tbebeetsg1-maker/ar_invoice_db_vtb)
-- 📊 [AR Invoice Power BI Dashboard](https://github.com/tbebeetsg1-maker/ar-invoice-powerbi-dashboard-vtb)
-- ☁️ [AWS EC2 Scheduler & Audit](https://github.com/tbebeetsg1-maker/aws-ec2-scheduler-audit_vtb)
-
----
-
-## 📊 Data & Analytics
-
-I'm especially interested in the connection between **data, databases, and business decisions**.
-
-I enjoy taking business information, organizing and analyzing the underlying data, and turning it into something useful — whether that's a database, a query, a dashboard, or an automated process.
-
-My Power BI and database projects are part of that ongoing exploration.
-
----
-
-## 🌱 Currently Learning & Building
-
-I'm continuing to expand my skills through certifications, coursework, and personal projects, with a growing focus on **databases, data analytics, cloud technology, and AI**.
-
-I believe the best way to learn technology is to **build something, break something, figure out why it broke, and build it better.** 😄
+| Project | What it does | Built with |
+|---|---|---|
+| 🤖 [Facebook Flier Automation Bot](https://github.com/tbebeetsg1-maker/facebook-flier-bot-make_vtb) | Human-in-the-loop automation that takes monthly promo fliers from client approval to automatic Facebook posting | Make.com, Google Sheets, Facebook Pages API |
+| ☁️ [AWS EC2 Scheduler & Audit](https://github.com/tbebeetsg1-maker/aws-ec2-scheduler-audit_vtb) | Starts/stops EC2 on a schedule, sends SNS alerts, and logs every action to an Oracle RDS audit table | AWS Lambda, EventBridge, SNS, Oracle RDS |
+| 🧾 [AR Invoice Database](https://github.com/tbebeetsg1-maker/ar_invoice_db_vtb) | AR/invoicing database with triggers that calculate totals and allocate payments automatically | Oracle SQL, PL/SQL |
+| 📊 [AR Invoice Power BI Dashboard](https://github.com/tbebeetsg1-maker/ar-invoice-powerbi-dashboard-vtb) | 8-page dashboard for AR aging, DSO, revenue trends, and customer credit risk | Power BI, DAX, Oracle SQL |
+| 💇 [Salon P&L & Invoice System](https://github.com/tbebeetsg1-maker/salon-pnl-vtb) | Invoice and expense app that produces P&L reporting across current and historical periods | Python, Flask, SQL |
+| 🗄️ [Oracle SQL Portfolio](https://github.com/tbebeetsg1-maker/oracle-sql-portfolio-vtb) | Joins, subqueries, aggregations, set operations, and DML in action | Oracle SQL |
 
 ---
 
 ## 🧭 A Little About My Approach
 
-I enjoy taking a business problem and turning it into something technical and useful.
+I enjoy taking a business problem and turning it into something technical and useful — a database, a dashboard, an automated workflow, or an AI agent that handles the boring parts.
 
-You'll probably find a little bit of everything here as I learn — databases, dashboards, Python projects, AWS experiments, automation, systems integration, and AI.
+I like puzzles, and I love the moment a stubborn connection finally clicks into place. 🧩
 
-I'm not trying to build a collection of perfect projects.
+I believe the best way to learn technology is to build something, break something, figure out why it broke, and build it better. 😄
 
-I'm building a **body of work that shows how I'm learning, experimenting, solving problems, and growing.**
-
-**Still learning. Still building. Still exploring.** 🔎
+I'm not trying to build a collection of perfect projects. I'm building a body of work that shows how I solve problems — and how I keep growing.
 
 ---
+
+## 🌱 Currently Building
+
+More AI automations, smarter workflows, and a few projects I'm not ready to reveal yet. 👀🛠️
+
+Still learning. Still building. Still proudly nerdy. 🤓
 
 ⭐ Thanks for stopping by!
