@@ -20,14 +20,15 @@ So I'm shifting gears toward **AI automation**, with databases as my foundation.
 ## 🛠️ What I'm Working With
 
 🤖 Agentic AI, OpenAI API & Prompt Engineering<br>
-⚙️ Make.com & Workflow Automation<br>
+⚙️ Make.com, n8n, Power Automate & Workflow Automation<br>
 🐍 Python<br>
-🗄️ Oracle SQL & PL/SQL<br>
+🗄️ Oracle SQL, PL/SQL & PostgreSQL<br>
 ☁️ AWS (Lambda, EventBridge, SNS, RDS, EC2)<br>
 📊 Power BI & DAX<br>
 🔗 Systems Integration (REST APIs, Postman, cXML)<br>
 🐧 Linux<br>
-🔄 Agile / Scrum
+🐳 Docker<br>
+🔄 Agile / Scrum & JIRA
 
 ---
 
@@ -35,6 +36,7 @@ So I'm shifting gears toward **AI automation**, with databases as my foundation.
 
 | Project | What it does | Built with |
 |---|---|---|
+| 🎯 [Job Hunt Agent](https://github.com/tbebeetsg1-maker/job-hunt-agent-vtb) | AI agent that reads job alerts, scores every posting against my resume, and emails me the top matches daily, fully hands-off | n8n, OpenAI API, PostgreSQL, Docker, Power Automate |
 | 🤖 [Facebook Flier Automation Bot](https://github.com/tbebeetsg1-maker/facebook-flier-bot-make_vtb) | Human-in-the-loop automation that takes monthly promo fliers from client approval to automatic Facebook posting | Make.com, Google Sheets, Facebook Pages API |
 | ☁️ [AWS EC2 Scheduler & Audit](https://github.com/tbebeetsg1-maker/aws-ec2-scheduler-audit_vtb) | Starts/stops EC2 on a schedule, sends SNS alerts, and logs every action to an Oracle RDS audit table | AWS Lambda, EventBridge, SNS, Oracle RDS |
 | 🧾 [AR Invoice Database](https://github.com/tbebeetsg1-maker/ar_invoice_db_vtb) | AR/invoicing database with triggers that calculate totals and allocate payments automatically | Oracle SQL, PL/SQL |
