@@ -37,8 +37,9 @@ So I'm shifting gears toward AI automation, with databases as my foundation. AI 
 
 | Project | What it does | Built with |
 |---|---|---|
-| 🎯 [Job Hunt Agent](https://github.com/tbebeetsg1-maker/job-hunt-agent-vtb) | AI agent that reads job alerts, scores every posting against my resume, and emails me the top matches daily, fully hands-off | n8n, OpenAI API, PostgreSQL, Docker, Power Automate |
 | 📞 [AI Party Line](https://github.com/tbebeetsg1-maker/ai-party-line_vtb) *(in progress)* | A shared conversation where Claude, ChatGPT and I work together in one place, with no more copying and pasting between AIs | Python, Claude API, OpenAI API |
+| 🎯 [Job Hunt Agent](https://github.com/tbebeetsg1-maker/job-hunt-agent-vtb) | AI agent that reads job alerts, scores every posting against my resume, and emails me the top matches daily, fully hands-off | n8n, OpenAI API, PostgreSQL, Docker, Power Automate |
+
 | 🤖 [Facebook Flier Automation Bot](https://github.com/tbebeetsg1-maker/facebook-flier-bot-make_vtb) | Human-in-the-loop automation that takes monthly promo fliers from client approval to automatic Facebook posting | Make.com, Google Sheets, Facebook Pages API |
 | ☁️ [AWS EC2 Scheduler & Audit](https://github.com/tbebeetsg1-maker/aws-ec2-scheduler-audit_vtb) | Starts/stops EC2 on a schedule, sends SNS alerts, and logs every action to an Oracle RDS audit table | AWS Lambda, EventBridge, SNS, Oracle RDS |
 | 🧾 [AR Invoice Database](https://github.com/tbebeetsg1-maker/ar_invoice_db_vtb) | AR/invoicing database with triggers that calculate totals and allocate payments automatically | Oracle SQL, PL/SQL |
